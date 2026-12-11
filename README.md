@@ -38,7 +38,7 @@ Supported ROS software development and sensor integration. During route tests I 
 | Engineering question | Project |
 | --- | --- |
 | How much travel happens between working passes? | **Coverage path planner** · A Python prototype generates parallel passes and an alternative visiting order. My next experiment is to measure the distance between passes for each order. |
-| How does diagonal movement change the shortest route? | **A* grid search** · Python reference implementation study with a Dijkstra cost comparison. |
+| How does diagonal movement change the shortest route? | **`A*` grid search** · Python reference implementation study with a Dijkstra cost comparison. |
 | How can a robot react to a blocked path? | **Free-roam autonomy** · ROS 2 prototype translating LiDAR sector observations into Ackermann motion requests. Command forwarding and return-home behaviour are still open. |
 | Is the vehicle off its path, or are the map layers misaligned? | **QGIS route review** · A guide to coordinate systems, waypoint spacing and route overlays. |
 | How do you keep tracking the same face when several people are visible? | **Computer vision prototype** · A stationary OpenCV and MediaPipe study of face association, tracking loss and head-pose estimation. |
